@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+  <aside class="sidebar">
+    <div class="sidebar-item active">Home</div>
+    <div class="sidebar-item">Search</div>
+    <div class="sidebar-item">TV Shows</div>
+    <div class="sidebar-item">Movies</div>
+    <div class="sidebar-item">Trending</div>
+    <div class="sidebar-item add">+</div>
+  </aside>
+
+  
+  <nav class="navbar">
+    <h1 class="logo">NETFLIX</h1>
+    <ul class="menu">
+      <li>Home</li>
+      <li>TV Shows</li>
+      <li>Movies</li>
+    </ul>
+  </nav>
+
+  
+  <section class="banner" id="heroBanner">
+    <div class="banner-overlay"></div>
+
+    <div class="banner-content">
+      <h1 id="bannerTitle">Featured Movie</h1>
+      <p id="bannerDesc">Watch anywhere. Cancel anytime.</p>
+
+      <div class="banner-buttons">
+        <button class="play-btn">Play</button>
+        <button class="trailer-btn">Watch Trailer</button>
+      </div>
+    </div> 
+  </section>
+
+  
+  <section class="movies">
+    <h3>Trending Now</h3>
+    <div class="movie-row" id="trendingRow"></div>
+  </section>
+
+  
+  <section class="movies">
+    <h3>Classics</h3>
+    <div class="movie-row" id="classicRow"></div>
+  </section>
+
+  
+  <div id="movieModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <img id="modalImg">
+      <h2 id="modalTitle"></h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
